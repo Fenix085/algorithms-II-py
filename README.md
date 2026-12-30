@@ -1,2 +1,2 @@
-# algorythms-II-py
+# algorithms-II-py
 
